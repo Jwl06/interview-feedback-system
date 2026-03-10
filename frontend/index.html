@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Interview Feedback System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .question {
+            background-color: #f0f0f0;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        textarea {
+            width: 100%;
+            height: 200px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            resize: vertical;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        .feedback {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 5px;
+            display: none;
+        }
+        .score {
+            font-size: 24px;
+            font-weight: bold;
+            color: #28a745;
+        }
+    </style>
+</head>
+<body>
+    <h1>AI Interview Feedback System</h1>
+    
+    <div class="question">
+        <h2>Interview Question:</h2>
+        <p id="question-text">Explain the difference between supervised and unsupervised machine learning, and give an example of each.</p>
+    </div>
+    
+    <h2>Your Answer:</h2>
+    <textarea id="answer" placeholder="Type your answer here..."></textarea>
+    
+    <button id="submit-btn">Submit Answer</button>
+    
+    <div id="feedback" class="feedback">
+        <h2>AI Feedback:</h2>
+        <div class="score">Score: <span id="score"></span>/10</div>
+        <h3>Strengths:</h3>
+        <p id="strengths"></p>
+        <h3>Weaknesses:</h3>
+        <p id="weaknesses"></p>
+        <h3>Suggestions:</h3>
+        <p id="suggestions"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
